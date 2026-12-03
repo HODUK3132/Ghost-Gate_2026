@@ -20,6 +20,7 @@ public class DialogueBox : MonoBehaviour
     void Update()
     {
         Keyboard kb = Keyboard.current;
+        if (Time.timeScale == 0f) { return; }
         if (choosing)
         {
             if (kb.digit1Key.wasPressedThisFrame) { Choose(1); }
