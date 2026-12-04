@@ -11,7 +11,9 @@ public static class GameData
     {
         maxHp = 10;
         hp = 10;
-        attack = 2;
+        attack = 0;
         potions = 0;
+        keys = 0;
     }
+    public static int keys = 0;
 }

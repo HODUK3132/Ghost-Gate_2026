@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
+using UnityEngine.InputSystem;
 public class PlayerStats : MonoBehaviour
 {
     public TMP_Text statText;
@@ -9,6 +10,15 @@ public class PlayerStats : MonoBehaviour
     {
         Time.timeScale = 1f;
         Refresh();
+    }
+    private void Update()
+    {
+        bool q = Keyboard.current.qKey.wasPressedThisFrame;
+        if(q&&GameData.potions>0&&Time.timeScale>0f)
+        {
+            GameData.potions -= 1;
+            AddHp(3);
+        }
     }
     public void Refresh()
     {

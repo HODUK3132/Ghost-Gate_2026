@@ -23,6 +23,7 @@ public class Inventory : MonoBehaviour
 
         if (keyText != null)
         {
+            GameData.keys = keys;
             keyText.text = "제사 음식 " + keys;
         }
     }
@@ -58,5 +59,10 @@ public class Inventory : MonoBehaviour
 
         // 감 전달 성공 시 대사 실행
         onPersimmonSuccess?.Invoke();
+    }
+    void Start()
+    {
+        keys = GameData.keys;
+        keyText.text = "열쇠 " + keys;
     }
 }
