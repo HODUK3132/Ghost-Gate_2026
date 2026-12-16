@@ -804,7 +804,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!58 &33127795
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -840,7 +840,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.4
+  m_Radius: 1.2
 --- !u!212 &33127796
 SpriteRenderer:
   serializedVersion: 2
@@ -890,7 +890,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 5746576080039108865, guid: 6a6387d3d2663df40925aa60050af7fd, type: 3}
+  m_Sprite: {fileID: -3582376032332736010, guid: 8d0de50f19691e944a73a6e5480372cf, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -909,11 +909,11 @@ Transform:
   m_GameObject: {fileID: 33127794}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.7183762, y: 0.8389511, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -64.5, y: -41.28, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1061460400}
+  m_Father: {fileID: 271854386}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &33127798
 MonoBehaviour:
@@ -973,7 +973,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a15d579d63ba51a42a64d22abf373f87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDrop
-  enemy: {fileID: 1411867336}
+  enemy: {fileID: 0}
   dropItem: {fileID: 33127794}
 --- !u!1 &39450280
 GameObject:
@@ -6783,6 +6783,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 963565999}
+  - {fileID: 33127797}
   - {fileID: 863658257}
   - {fileID: 1842210890}
   - {fileID: 2111650757}
@@ -25354,9 +25355,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1467283964}
-  - {fileID: 1411867336}
   - {fileID: 2118234968}
-  - {fileID: 33127797}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1061460402
@@ -25387,22 +25386,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TransformationCutscene
   enemyType: 0
   resident: {fileID: 1467283959}
-  waterGhost: {fileID: 1411867335}
+  waterGhost: {fileID: 2118234967}
   playerMovement: {fileID: 1962530395}
   playerInput: {fileID: 1962530394}
   playerRb: {fileID: 1962530391}
   playerCombat: {fileID: 1962530400}
   mainCamera: {fileID: 642843415}
-  zoomMultiplier: 1.4
-  zoomDuration: 0.8
-  enemyMovement: {fileID: 1411867338}
-  enemyBattle: {fileID: 0}
-  enemyAttack: {fileID: 1411867343}
-  enemyRb: {fileID: 1411867340}
-  enemyCollider: {fileID: 1411867339}
-  enemyAnimator: {fileID: 1411867342}
-  transformationDuration: 1.5
-  waitAfterTransformation: 0.5
+  zoomMultiplier: 1.6
+  zoomDuration: 1
+  enemyMovement: {fileID: 2118234969}
+  enemyBattle: {fileID: 2118234973}
+  enemyAttack: {fileID: 0}
+  enemyRb: {fileID: 2118234971}
+  enemyCollider: {fileID: 2118234970}
+  enemyAnimator: {fileID: 0}
+  transformationDuration: 1.6
+  waitAfterTransformation: 1
 --- !u!1 &1066638475
 GameObject:
   m_ObjectHideFlags: 0
@@ -27660,281 +27659,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 188918628}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1411867335
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1411867336}
-  - component: {fileID: 1411867341}
-  - component: {fileID: 1411867340}
-  - component: {fileID: 1411867339}
-  - component: {fileID: 1411867338}
-  - component: {fileID: 1411867337}
-  - component: {fileID: 1411867342}
-  - component: {fileID: 1411867343}
-  - component: {fileID: 1411867344}
-  m_Layer: 3
-  m_Name: Enemy_Normal
-  m_TagString: Enemy
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &1411867336
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1411867335}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.708374, y: 3.38895, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1061460400}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1411867337
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1411867335}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 09b5b7f3eb17f234e8b0979250553eeb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHealth: 30
-  currentHealth: 0
-  onDeath:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 33127800}
-        m_TargetAssemblyTypeName: EnemyDrop, Assembly-CSharp
-        m_MethodName: DropItem
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1012219006}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-  hitEffect: {fileID: 1411867344}
---- !u!114 &1411867338
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1411867335}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e8a33ca2b76a7a4abdab372e0a41935, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  moveSpeed: 2
-  chaseRange: 5
-  player: {fileID: 1962530393}
-  dialogueBox: {fileID: 814779206}
---- !u!58 &1411867339
-CircleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1411867335}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 0.4
---- !u!50 &1411867340
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1411867335}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 0
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 4
---- !u!212 &1411867341
-SpriteRenderer:
-  serializedVersion: 2
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1411867335}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 3
-  m_MaskInteraction: 0
-  m_Sprite: {fileID: 6323231545771804286, guid: 73b3e49cb308c004a983636c7e79cbee, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
-  m_FlipY: 0
-  m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
-  m_AdaptiveModeThreshold: 0.5
-  m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
---- !u!95 &1411867342
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1411867335}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 25dfba11c94bbe54b843c4a37db9d227, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!114 &1411867343
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1411867335}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3d5c2ef13b6937749bc340e32615689b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
-  attackDamage: 1
-  attackRange: 1
-  attackCooldown: 1.5
-  player: {fileID: 1962530393}
-  playerStats: {fileID: 1962530399}
-  dialogueBox: {fileID: 814779206}
-  animator: {fileID: 1411867342}
---- !u!114 &1411867344
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1411867335}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d56301586d1a5c4439cf0d467fa2ace0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HitEffect
-  spriteRenderer: {fileID: 0}
-  hitColor: {r: 0, g: 0, b: 0, a: 1}
-  flashDuration: 0.1
 --- !u!1 &1418222046
 GameObject:
   m_ObjectHideFlags: 0
@@ -28982,7 +28706,7 @@ GameObject:
   - component: {fileID: 1467283961}
   - component: {fileID: 1467283960}
   m_Layer: 0
-  m_Name: Resident
+  m_Name: Shaman boss
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29001,20 +28725,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
   lines:
-  - speaker: "\uB098"
-    text: "\uAD1C\uCC2E\uC73C\uC2DC\uC624!?"
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
-  - speaker: "\uC8FC\uBBFC"
-    text: "\uC5B4\uC11C..\uC81C\uC0AC\uC74C\uC2DD\uC744...\uC804\uB2EC"
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
-  - speaker: "\uB098"
-    text: "\uC77C\uB2E8 \uAC19\uC774 \uC774\uB3D9\uD558\uC138\uB098."
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
-  - speaker: "\uC8FC\uBBFC"
-    text: "(\uAD34\uB85C\uC6CC\uD55C\uB2E4)"
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
-  choice1: '!!!'
-  choice2: "\uC7A0\uAE50 \uAE30\uB2E4\uB9AC\uC2DC\uC624."
+  - speaker: "\uBB34\uB2F9"
+    text: "\uC5B4\uB514 \uADF8\uB300\uAC00 \uC12C\uAE30\uB294 \uC2E0\uC740 \uC5BC\uB9C8\uB098
+      \uAC15\uD55C\uC9C0 \uBCF4\uB3C4\uB85D \uD558\uC9C0."
+    portrait: {fileID: 0}
+  choice1: "(\uC2F8\uC6B0\uAE30)"
+  choice2: 
   onChoice1:
     m_PersistentCalls:
       m_Calls:
@@ -29029,18 +28745,6 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1012219006}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
         m_CallState: 2
   onChoice2:
     m_PersistentCalls:
@@ -29097,7 +28801,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 2.5
+  m_Radius: 3
 --- !u!61 &1467283962
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -29193,7 +28897,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 2115745332489854818, guid: eddee8cc9388ce5459b93db959e2be80, type: 3}
+  m_Sprite: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -29212,8 +28916,8 @@ Transform:
   m_GameObject: {fileID: 1467283959}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.651, y: 3.3889503, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 5.362, y: -40.471, z: 0}
+  m_LocalScale: {x: 0.9, y: 0.9, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 475137191}
@@ -43582,18 +43286,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1430286711}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
   onPersimmonFail:
     m_PersistentCalls:
       m_Calls:
@@ -44827,22 +44519,22 @@ MonoBehaviour:
       \uADF8\uB300\uC758 \uCD94\uC545\uD55C \uC545\uD589\uC744 \uB0B4 \uC190\uC73C\uB85C
       \uB05D\uB0B4\uACA0\uC18C!"
     portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
-  choice1: "(\uC2F8\uC6B0\uAE30)"
+  choice1: ...
   choice2: 
   onChoice1:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 367249637}
-        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
-        m_MethodName: Say
-        m_Mode: 1
+      - m_Target: {fileID: 1467283959}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
-          m_BoolArgument: 0
+          m_BoolArgument: 1
         m_CallState: 2
       - m_Target: {fileID: 188918623}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
@@ -44897,7 +44589,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2111650757
 Transform:
   m_ObjectHideFlags: 0
@@ -44907,7 +44599,7 @@ Transform:
   m_GameObject: {fileID: 2111650756}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -117.01, y: -22.38, z: 0}
+  m_LocalPosition: {x: -117.01, y: -21.85, z: 0}
   m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -44990,7 +44682,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_Radius: 3
 --- !u!212 &2111650760
 SpriteRenderer:
   serializedVersion: 2
@@ -45140,9 +44832,8 @@ GameObject:
   - component: {fileID: 2118234969}
   - component: {fileID: 2118234973}
   - component: {fileID: 2118234974}
-  - component: {fileID: 2118234975}
   m_Layer: 3
-  m_Name: Enemy_Boss
+  m_Name: EvilGod_Boss
   m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -45157,7 +44848,7 @@ Transform:
   m_GameObject: {fileID: 2118234967}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.708374, y: 3.38895, z: 0}
+  m_LocalPosition: {x: 5.4, y: -39.72, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -45291,7 +44982,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 6323231545771804286, guid: 73b3e49cb308c004a983636c7e79cbee, type: 3}
+  m_Sprite: {fileID: -2395544861653103365, guid: ff7a8d3fa974490458753786a2c1be91, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -45308,7 +44999,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2118234967}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f74a5e8f867e0b442afae16abdaa9c89, type: 3}
   m_Name: 
@@ -45320,7 +45011,31 @@ MonoBehaviour:
   attack: 2
   onWin:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1162784297}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 134771724}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
   screen: {fileID: 814779207}
 --- !u!95 &2118234974
 Animator:
@@ -45332,7 +45047,7 @@ Animator:
   m_GameObject: {fileID: 2118234967}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 25dfba11c94bbe54b843c4a37db9d227, type: 2}
+  m_Controller: {fileID: 9100000, guid: d5599ffe5c9f63e47904e4e2c2ac040c, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -45344,36 +45059,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &2118234975
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2118234967}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 09b5b7f3eb17f234e8b0979250553eeb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHealth: 30
-  currentHealth: 0
-  onDeath:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1061460402}
-        m_TargetAssemblyTypeName: EnemyDrop, Assembly-CSharp
-        m_MethodName: DropItem
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  hitEffect: {fileID: 0}
 --- !u!1 &2143798567
 GameObject:
   m_ObjectHideFlags: 0
