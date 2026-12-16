@@ -1,18 +1,28 @@
-
+using System.Collections;
 using UnityEngine;
 
 public class Door : MonoBehaviour
 {
+    [Header("Door Settings")]
     public Transform target;
     public GameObject prompt;
     public DialogueBox dialogueBox;
     public int needKeys = 0;
     public Talk lockedTalk;
 
-    // 감 전달이 필요한 문인지 설정
     public bool requirePersimmonDelivery = false;
 
+    [Header("Sound Settings")]
+    public AudioSource audioSource;
+    public AudioClip doorOpenSound;
+    public AudioClip doorCloseSound;
+
+    [Header("Timing Settings")]
+    public float enterDelay = 0.5f;
+    public float closeDelay = 0.2f;
+
     private Transform player;
+    private bool isUsing = false;
 
     void OnTriggerEnter2D(Collider2D other)
     {
@@ -29,15 +39,19 @@ public class Door : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             prompt.SetActive(false);
-            dialogueBox.nearDoor = null;
+
+            if (dialogueBox.nearDoor == this)
+                dialogueBox.nearDoor = null;
         }
     }
 
     public void Use()
     {
         if (player == null) return;
+        if (isUsing) return;
 
-        Inventory inventory = player.GetComponent<Inventory>();
+        Inventory inventory =
+            player.GetComponent<Inventory>();
 
         if (inventory == null)
         {
@@ -45,7 +59,7 @@ public class Door : MonoBehaviour
             return;
         }
 
-        // 감을 전달해야 하는 문인데 아직 전달하지 않은 경우
+        // 감 전달 조건 확인
         if (requirePersimmonDelivery &&
             !inventory.hasDeliveredPersimmon)
         {
@@ -55,15 +69,53 @@ public class Door : MonoBehaviour
             return;
         }
 
-        // 기존 제사 음식 개수 조건
+        // 제사 음식 개수 조건 확인
         if (inventory.keys >= needKeys)
         {
-            player.position = target.position;
+            StartCoroutine(EnterDoor());
         }
         else
         {
             if (lockedTalk != null)
                 lockedTalk.Say();
         }
+    }
+
+    private IEnumerator EnterDoor()
+    {
+        isUsing = true;
+
+        Transform enteringPlayer = player;
+
+        // 문 열리는 효과음
+        if (audioSource != null && doorOpenSound != null)
+        {
+            audioSource.PlayOneShot(doorOpenSound);
+        }
+
+        // 문을 여는 시간
+        yield return new WaitForSeconds(enterDelay);
+
+        // 플레이어 이동
+        enteringPlayer.position = target.position;
+
+        // 문을 통과한 후 대기
+        yield return new WaitForSeconds(closeDelay);
+
+        // 문 닫히는 효과음
+        if (audioSource != null && doorCloseSound != null)
+        {
+            audioSource.PlayOneShot(doorCloseSound);
+        }
+
+        // 효과음 중복 재생 방지
+        if (doorCloseSound != null)
+        {
+            yield return new WaitForSeconds(
+                doorCloseSound.length
+            );
+        }
+
+        isUsing = false;
     }
 }
