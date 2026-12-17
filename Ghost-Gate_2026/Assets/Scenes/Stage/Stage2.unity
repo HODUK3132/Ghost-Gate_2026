@@ -3725,7 +3725,7 @@ MonoBehaviour:
   lines:
   - speaker: "\uBB34\uB2F9"
     text: "\uAD1C\uCC2E\uC18C? \uB2E4\uCE5C \uACF3\uC740 \uC5C6\uC18C?"
-    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
+    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   - speaker: "\uB098"
     text: "\uB098\uB294 \uAD1C\uCC2E\uC18C."
     portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
@@ -4486,7 +4486,7 @@ MonoBehaviour:
   lines:
   - speaker: "\uB098"
     text: "\uC54C\uACA0\uC18C...."
-    portrait: {fileID: 0}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   choice1: 
   choice2: 
   onChoice1:
@@ -5728,7 +5728,7 @@ MonoBehaviour:
   - speaker: "\uBB34\uB2F9"
     text: "\uADF8\uB300\uB294 \uC800 \uC9D1\uC5D0 \uAC00\uC11C \uC81C\uC0AC \uC74C\uC2DD\uC744
       \uCC3E\uC544\uC8FC\uC2DC\uC624."
-    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
+    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   choice1: "\uC54C\uACA0\uC18C."
   choice2: "\uC7A0\uC2DC \uC788\uB2E4\uAC00 \uC624\uACA0\uC18C."
   onChoice1:
@@ -5893,7 +5893,7 @@ MonoBehaviour:
   - speaker: "\uB098"
     text: "\uC77C\uC774 \uB05D\uB098\uBA74 \uC774\uACF3\uC5D0\uC11C \uB2E4\uC2DC
       \uB9CC\uB0A9\uC2DC\uB2E4."
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   choice1: 
   choice2: 
   onChoice1:
@@ -47728,16 +47728,16 @@ MonoBehaviour:
   lines:
   - speaker: "\uB098"
     text: "\uAD1C\uCC2E\uC73C\uC2DC\uC624!?"
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   - speaker: "\uC8FC\uBBFC"
     text: "\uC5B4\uC11C..\uC81C\uC0AC\uC74C\uC2DD\uC744...\uC804\uB2EC"
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -7387431275846921806, guid: eddee8cc9388ce5459b93db959e2be80, type: 3}
   - speaker: "\uB098"
     text: "\uC77C\uB2E8 \uAC19\uC774 \uC774\uB3D9\uD558\uC138\uB098."
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   - speaker: "\uC8FC\uBBFC"
     text: "(\uAD34\uB85C\uC6CC\uD55C\uB2E4)"
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -7387431275846921806, guid: eddee8cc9388ce5459b93db959e2be80, type: 3}
   choice1: '!!!'
   choice2: "\uC7A0\uAE50 \uAE30\uB2E4\uB9AC\uC2DC\uC624."
   onChoice1:
@@ -77532,11 +77532,11 @@ MonoBehaviour:
   lines:
   - speaker: "\uB098"
     text: "\uAD6C\uD574 \uC624\uAE30\uB294 \uD558\uC600\uC73C\uB098...."
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   - speaker: "\uB098"
     text: "\uC0AC\uB78C\uC774 \uADC0\uC2E0\uC73C\uB85C \uBCC0\uD558\uB294 \uAC83\uC744
       \uBCF4\uC558\uC18C."
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   - speaker: "\uBB34\uB2F9"
     text: "\uC774\uACF3\uC5D0 \uAE43\uB4E0 \uC800\uC8FC \uB54C\uBB38\uC774\uC624."
     portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}

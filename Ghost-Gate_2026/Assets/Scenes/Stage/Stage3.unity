@@ -7434,7 +7434,7 @@ MonoBehaviour:
   - speaker: "\uBB34\uB2F9"
     text: "\uC5B4\uB514 \uADF8\uB300\uAC00 \uC12C\uAE30\uB294 \uC2E0\uC740 \uC5BC\uB9C8\uB098
       \uAC15\uD55C\uC9C0 \uBCF4\uB3C4\uB85D \uD558\uC9C0."
-    portrait: {fileID: 0}
+    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   choice1: 
   choice2: 
   onChoice1:
@@ -26544,13 +26544,13 @@ MonoBehaviour:
   - speaker: "\uB098"
     text: "\uADF8\uB300\uC5D0\uAC8C \uD55C \uAC00\uC9C0 \uBB3B\uACE0 \uC2F6\uC740
       \uAC83\uC774 \uC788\uC18C."
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
+  - speaker: "\uBB34\uB2F9"
+    text: "\uBB34\uC5C7\uC774\uC624?"
     portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   - speaker: "\uBB34\uB2F9"
     text: "\uBB34\uC5C7\uC774\uC624?"
-    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
-  - speaker: "\uBB34\uB2F9"
-    text: "\uBB34\uC5C7\uC774\uC624?"
-    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
+    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   - speaker: "\uB098"
     text: "\uADF8\uB300\uB294 \uC5B4\uCC0C \uC774\uACF3\uC758 \uC800\uC8FC\uC5D0
       \uB300\uD574 \uADF8\uB9AC \uC798 \uC54C\uACE0 \uC788\uB294 \uAC83\uC774\uC624?"
@@ -26558,20 +26558,20 @@ MonoBehaviour:
   - speaker: "\uBB34\uB2F9"
     text: "\uBB34\uB2F9\uC774\uB77C\uBA74 \uB9C8\uB545\uD788 \uC54C\uC544\uC57C \uD560
       \uAC83\uC774 \uC544\uB2C8\uACA0\uC18C?"
-    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
+    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   - speaker: "\uB098"
     text: "\uD5C8\uB098 \uCC98\uC74C\uBD80\uD130 \uC774 \uBAA8\uB4E0 \uAC83\uC744
       \uC54C\uACE0 \uC788\uC5C8\uB358 \uB4EF\uD558\uC624."
     portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   - speaker: "\uBB34\uB2F9"
     text: ....
-    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
+    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   - speaker: "\uBB34\uB2F9"
     text: "\uC4F8\uB370\uC5C6\uB294 \uC758\uC2EC\uC740 \uAC70\uB450\uC2DC\uC624."
-    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
+    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   - speaker: "\uBB34\uB2F9"
     text: "\uC774\uC81C \uC5BC\uB9C8 \uB0A8\uC9C0 \uC54A\uC558\uC18C."
-    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
+    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   choice1: "\uC54C\uACA0\uC18C."
   choice2: "\uC7A0\uC2DC \uC788\uB2E4\uAC00 \uC624\uACA0\uC18C."
   onChoice1:
@@ -29073,7 +29073,7 @@ MonoBehaviour:
   - speaker: "\uBB34\uB2F9"
     text: "\uC5B4\uB514 \uADF8\uB300\uAC00 \uC12C\uAE30\uB294 \uC2E0\uC740 \uC5BC\uB9C8\uB098
       \uAC15\uD55C\uC9C0 \uBCF4\uB3C4\uB85D \uD558\uC9C0."
-    portrait: {fileID: 0}
+    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   choice1: "(\uC2F8\uC6B0\uAE30)"
   choice2: 
   onChoice1:
@@ -45357,21 +45357,21 @@ MonoBehaviour:
     portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   - speaker: "\uB098"
     text: "\uC774\uC81C \uC800\uC8FC\uB97C \uD480 \uC218 \uC788\uB294 \uAC83\uC774\uC624?"
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   - speaker: "\uBB34\uB2F9"
     text: "\uC800\uC8FC\uB97C \uD47C\uB2E4\uB77C.... \uC544\uC9C1\uB3C4 \uADF8\uB9AC
       \uBBFF\uACE0 \uC788\uC5C8\uC18C?"
     portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   - speaker: "\uB098"
     text: "\uADF8\uAC8C \uBB34\uC2A8 \uB9D0\uC774\uC624?"
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   - speaker: "\uBB34\uB2F9"
     text: "\uC774 \uB9C8\uC744\uC5D0 \uC800\uC8FC\uB97C \uB0B4\uB9B0 \uC790\uAC00
       \uBC14\uB85C \uB098\uC694."
     portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   - speaker: "\uB098"
     text: "\uCC98\uC74C\uBD80\uD130 \uB098\uB97C \uC18D\uC778 \uAC83\uC774\uC624?!"
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   - speaker: "\uBB34\uB2F9"
     text: "\uD5CC\uB370 \uB2F9\uC2E0\uC744 \uB2EE\uC740 \uC624\uB798\uC804 \uC8FD\uC740
       \uBB34\uB2F9 \uD558\uB098\uAC00 \uB5A0\uC624\uB974\uB294\uAD6C\uB824."
@@ -45386,7 +45386,7 @@ MonoBehaviour:
     portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
   - speaker: "\uB098"
     text: ....
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   - speaker: "\uBB34\uB2F9"
     text: "\uADF8\uB300 \uB610\uD55C \uADF8\uC790\uC640 \uAC19\uC740 \uC6B4\uBA85\uC744
       \uB9DE\uC774\uD558\uAC8C \uB420 \uAC83\uC774\uC624."
@@ -45395,7 +45395,7 @@ MonoBehaviour:
     text: "\uB354\uB294 \uB9D0\uC744 \uC11E\uC744 \uD544\uC694\uB3C4 \uC5C6\uACA0\uC18C.
       \uADF8\uB300\uC758 \uCD94\uC545\uD55C \uC545\uD589\uC744 \uB0B4 \uC190\uC73C\uB85C
       \uB05D\uB0B4\uACA0\uC18C!"
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   choice1: ...
   choice2: 
   onChoice1:
