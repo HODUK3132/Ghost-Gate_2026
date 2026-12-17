@@ -46236,7 +46236,7 @@ MonoBehaviour:
   lines:
   - speaker: "\uB098"
     text: "\uC6B0\uC120 \uAC00\uC11C \uC0B4\uD3B4\uBD10\uC57C\uACA0\uC5B4."
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   choice1: 
   choice2: 
   onChoice1:
@@ -76218,7 +76218,7 @@ MonoBehaviour:
   lines:
   - speaker: "\uB098"
     text: "\uB2E4\uC74C\uC5D0 \uB2E4\uC2DC\uC624\uC790."
-    portrait: {fileID: -5965902019929701280, guid: 1b753e6b88809df4a96813621d06b33a, type: 3}
+    portrait: {fileID: -2619678155274478866, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   choice1: 
   choice2: 
   onChoice1:
