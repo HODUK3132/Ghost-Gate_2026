@@ -45036,7 +45036,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2156165e4f926354885d42b7343cb345, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FoodIconUI
-  stageNumber: 2
+  stageNumber: 3
   inventory: {fileID: 1962530396}
   foodIcons:
   - {fileID: 442846783}
