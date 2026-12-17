@@ -286,9 +286,9 @@ MonoBehaviour:
   needKeys: 1
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
-  audioSource: {fileID: 0}
-  doorOpenSound: {fileID: 0}
-  doorCloseSound: {fileID: 0}
+  audioSource: {fileID: 602751404}
+  doorOpenSound: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
+  doorCloseSound: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   enterDelay: 0.5
   closeDelay: 0.2
 --- !u!212 &12347612
@@ -774,7 +774,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 440a6364c57d370a0cebecae78210772, type: 3}
+  m_Resource: {fileID: 8300000, guid: 1303d8d9dbff6674f939f13756fece4c, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -1263,9 +1263,9 @@ MonoBehaviour:
   needKeys: 0
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
-  audioSource: {fileID: 0}
-  doorOpenSound: {fileID: 0}
-  doorCloseSound: {fileID: 0}
+  audioSource: {fileID: 602751404}
+  doorOpenSound: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
+  doorCloseSound: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   enterDelay: 0.5
   closeDelay: 0.2
 --- !u!212 &58761159
@@ -1355,9 +1355,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 50407cc416e4aff4c50b7a3e45b06047, type: 3}
+  m_Resource: {fileID: 8300000, guid: 0cb6c18b0d01ce346877044a67d4fa71, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.4
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -7238,9 +7238,9 @@ MonoBehaviour:
   needKeys: 0
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
-  audioSource: {fileID: 0}
-  doorOpenSound: {fileID: 0}
-  doorCloseSound: {fileID: 0}
+  audioSource: {fileID: 602751404}
+  doorOpenSound: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
+  doorCloseSound: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   enterDelay: 0.5
   closeDelay: 0.2
 --- !u!212 &340922683
@@ -8156,9 +8156,9 @@ MonoBehaviour:
   needKeys: 3
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
-  audioSource: {fileID: 0}
-  doorOpenSound: {fileID: 0}
-  doorCloseSound: {fileID: 0}
+  audioSource: {fileID: 602751404}
+  doorOpenSound: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
+  doorCloseSound: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   enterDelay: 0.5
   closeDelay: 0.2
 --- !u!212 &460213860
@@ -8447,9 +8447,9 @@ MonoBehaviour:
   needKeys: 0
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
-  audioSource: {fileID: 0}
-  doorOpenSound: {fileID: 0}
-  doorCloseSound: {fileID: 0}
+  audioSource: {fileID: 602751404}
+  doorOpenSound: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
+  doorCloseSound: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   enterDelay: 0.5
   closeDelay: 0.2
 --- !u!212 &498449125
@@ -8933,7 +8933,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: f9d1c178329a2514fbfb27ce1dcc3cc9, type: 3}
+  m_Resource: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -9622,6 +9622,7 @@ GameObject:
   m_Component:
   - component: {fileID: 657071485}
   - component: {fileID: 657071484}
+  - component: {fileID: 657071486}
   m_Layer: 0
   m_Name: SFX_Hit
   m_TagString: Untagged
@@ -9640,7 +9641,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 74f8b2ad8bb9c01909386d749735b2fd, type: 3}
+  m_Resource: {fileID: 8300000, guid: e4cfdfeb24feedc42872874cc8744ef5, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -9741,6 +9742,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1979042951}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &657071486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 657071483}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e65673dc5a82a4f82885f7551f9ede, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitSound
+  audioSource: {fileID: 657071484}
 --- !u!1 &690273190
 GameObject:
   m_ObjectHideFlags: 0
@@ -25636,6 +25650,12 @@ MonoBehaviour:
   enemyAnimator: {fileID: 0}
   transformationDuration: 1.6
   waitAfterTransformation: 1
+  changeBGM: 1
+  bgmSource: {fileID: 2047097239}
+  transformationBGM: {fileID: 0}
+  fadeOutDuration: 0.5
+  fadeInDuration: 1
+  bgmVolume: 0.3
 --- !u!1 &1066638475
 GameObject:
   m_ObjectHideFlags: 0
@@ -25851,9 +25871,9 @@ MonoBehaviour:
   needKeys: 0
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
-  audioSource: {fileID: 0}
-  doorOpenSound: {fileID: 0}
-  doorCloseSound: {fileID: 0}
+  audioSource: {fileID: 602751404}
+  doorOpenSound: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
+  doorCloseSound: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   enterDelay: 0.5
   closeDelay: 0.2
 --- !u!212 &1069761883
@@ -26963,7 +26983,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 99d2f207dfd01894392c0c8969cc50a7, type: 3}
+  m_Resource: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -30485,8 +30505,8 @@ MonoBehaviour:
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
   audioSource: {fileID: 602751404}
-  doorOpenSound: {fileID: 8300000, guid: f9d1c178329a2514fbfb27ce1dcc3cc9, type: 3}
-  doorCloseSound: {fileID: 8300000, guid: 99d2f207dfd01894392c0c8969cc50a7, type: 3}
+  doorOpenSound: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
+  doorCloseSound: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   enterDelay: 0.5
   closeDelay: 0.2
 --- !u!212 &1655458437
@@ -31668,8 +31688,8 @@ MonoBehaviour:
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
   audioSource: {fileID: 602751404}
-  doorOpenSound: {fileID: 8300000, guid: f9d1c178329a2514fbfb27ce1dcc3cc9, type: 3}
-  doorCloseSound: {fileID: 8300000, guid: 99d2f207dfd01894392c0c8969cc50a7, type: 3}
+  doorOpenSound: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
+  doorCloseSound: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   enterDelay: 0.5
   closeDelay: 0.2
 --- !u!212 &1786348766
@@ -44771,9 +44791,9 @@ MonoBehaviour:
   needKeys: 0
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
-  audioSource: {fileID: 0}
-  doorOpenSound: {fileID: 0}
-  doorCloseSound: {fileID: 0}
+  audioSource: {fileID: 602751404}
+  doorOpenSound: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
+  doorCloseSound: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   enterDelay: 0.5
   closeDelay: 0.2
 --- !u!212 &2042274065
@@ -46261,9 +46281,9 @@ MonoBehaviour:
   needKeys: 0
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
-  audioSource: {fileID: 0}
-  doorOpenSound: {fileID: 0}
-  doorCloseSound: {fileID: 0}
+  audioSource: {fileID: 602751404}
+  doorOpenSound: {fileID: 8300000, guid: fec303da50050ee41b6b976bf0eda495, type: 3}
+  doorCloseSound: {fileID: 8300000, guid: cc09e22a5c830434184863a3a644d0b0, type: 3}
   enterDelay: 0.5
   closeDelay: 0.2
 --- !u!212 &2144673767

@@ -43,6 +43,21 @@ public class TransformationCutscene : MonoBehaviour
     public float transformationDuration = 1.5f;
     public float waitAfterTransformation = 0.5f;
 
+    // BGM 전환 기능
+    [Header("BGM Settings")]
+    public bool changeBGM = false;
+    public AudioSource bgmSource;
+    public AudioClip transformationBGM;
+
+    [Min(0f)]
+    public float fadeOutDuration = 0.5f;
+
+    [Min(0f)]
+    public float fadeInDuration = 1f;
+
+    [Range(0f, 1f)]
+    public float bgmVolume = 0.3f;
+
     private bool hasStarted = false;
 
     private static readonly int TransformationHash =
@@ -76,7 +91,6 @@ public class TransformationCutscene : MonoBehaviour
     {
         float originalSize = mainCamera.orthographicSize;
 
-        // ★ 수정: 줌아웃에서 줌인으로 변경
         float zoomInSize =
             originalSize / Mathf.Max(1f, zoomMultiplier);
 
@@ -115,10 +129,32 @@ public class TransformationCutscene : MonoBehaviour
             enemyRb.simulated = false;
         }
 
-        // ★ 수정: 카메라 줌인
+        // BGM 전환 가능 여부 확인
+        bool canChangeBGM =
+            changeBGM &&
+            bgmSource != null &&
+            transformationBGM != null;
+
+        // 카메라 줌인과 동시에 기존 BGM 감소
+        Coroutine fadeOutRoutine = null;
+
+        if (canChangeBGM)
+        {
+            fadeOutRoutine = StartCoroutine(
+                FadeBGM(0f, fadeOutDuration)
+            );
+        }
+
+        // 카메라 줌인
         yield return StartCoroutine(
             ZoomCamera(originalSize, zoomInSize)
         );
+
+        // 기존 BGM 감소 완료 대기
+        if (fadeOutRoutine != null)
+        {
+            yield return fadeOutRoutine;
+        }
 
         // 주민과 몬스터 위치 일치
         waterGhost.transform.position =
@@ -127,6 +163,22 @@ public class TransformationCutscene : MonoBehaviour
         // 주민 제거 및 몬스터 즉시 등장
         resident.SetActive(false);
         waterGhost.SetActive(true);
+
+        // 새로운 BGM 재생
+        if (canChangeBGM)
+        {
+            bgmSource.Stop();
+
+            bgmSource.clip = transformationBGM;
+            bgmSource.loop = true;
+            bgmSource.volume = 0f;
+
+            bgmSource.Play();
+
+            StartCoroutine(
+                FadeBGM(bgmVolume, fadeInDuration)
+            );
+        }
 
         // 변신 애니메이션 재생
         if (enemyAnimator != null)
@@ -146,7 +198,7 @@ public class TransformationCutscene : MonoBehaviour
             waitAfterTransformation
         );
 
-        // ★ 수정: 카메라 원래 크기로 복귀
+        // 카메라 원래 크기로 복귀
         yield return StartCoroutine(
             ZoomCamera(zoomInSize, originalSize)
         );
@@ -186,6 +238,44 @@ public class TransformationCutscene : MonoBehaviour
         // 몬스터 이동 재개
         if (enemyMovement != null)
             enemyMovement.enabled = true;
+    }
+
+    // BGM 볼륨 전환
+    private IEnumerator FadeBGM(
+        float targetVolume,
+        float duration
+    )
+    {
+        if (bgmSource == null)
+            yield break;
+
+        if (duration <= 0f)
+        {
+            bgmSource.volume = targetVolume;
+            yield break;
+        }
+
+        float startVolume = bgmSource.volume;
+        float elapsed = 0f;
+
+        while (elapsed < duration)
+        {
+            elapsed += Time.deltaTime;
+
+            float t = Mathf.Clamp01(
+                elapsed / duration
+            );
+
+            bgmSource.volume = Mathf.Lerp(
+                startVolume,
+                targetVolume,
+                t
+            );
+
+            yield return null;
+        }
+
+        bgmSource.volume = targetVolume;
     }
 
     private IEnumerator ZoomCamera(float from, float to)

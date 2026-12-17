@@ -8,7 +8,6 @@ public class PlayerStats : MonoBehaviour
     public TMP_Text statText;
     public GameObject gameOverPanel;
 
-    // ★ 추가: 피격 이펙트
     [Header("Hit Effect")]
     public HitEffect hitEffect;
 
@@ -16,7 +15,6 @@ public class PlayerStats : MonoBehaviour
     {
         Time.timeScale = 1f;
 
-        // ★ 추가: 피격 이펙트 자동 연결
         if (hitEffect == null)
             hitEffect = GetComponent<HitEffect>();
 
@@ -74,7 +72,13 @@ public class PlayerStats : MonoBehaviour
 
         Refresh();
 
-        // ★ 추가: 플레이어 피격 이펙트 실행
+        // ★ 추가: 공통 피격음 재생
+        if (amount > 0)
+        {
+            HitSound.Play();
+        }
+
+        // 플레이어 피격 이펙트
         if (hitEffect != null)
         {
             hitEffect.PlayHitEffect();

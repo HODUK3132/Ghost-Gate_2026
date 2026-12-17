@@ -12,7 +12,6 @@ public class EnemyHealth : MonoBehaviour
     [Header("Death Event")]
     public UnityEvent onDeath;
 
-    // ★ 추가: 피격 이펙트
     [Header("Hit Effect")]
     public HitEffect hitEffect;
 
@@ -22,7 +21,6 @@ public class EnemyHealth : MonoBehaviour
     {
         currentHealth = maxHealth;
 
-        // ★ 추가: 피격 이펙트 자동 연결
         if (hitEffect == null)
             hitEffect = GetComponent<HitEffect>();
     }
@@ -37,7 +35,13 @@ public class EnemyHealth : MonoBehaviour
 
         Debug.Log(gameObject.name + " HP: " + currentHealth);
 
-        // ★ 추가: 피격 이펙트 실행
+        // ★ 추가: 공통 피격음 재생
+        if (damage > 0)
+        {
+            HitSound.Play();
+        }
+
+        // 피격 이펙트 실행
         if (hitEffect != null)
         {
             hitEffect.PlayHitEffect();
