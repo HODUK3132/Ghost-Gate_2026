@@ -76700,7 +76700,7 @@ MonoBehaviour:
   - {fileID: -6580944793080727435, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   - {fileID: -5345918348609271579, guid: dff1a4ac099e6f343b26aa8f3b98b8eb, type: 3}
   dialogueBox: {fileID: 814779206}
-  nextSceneName: Stage3
+  nextSceneName: cut_2
 --- !u!114 &1962530396
 MonoBehaviour:
   m_ObjectHideFlags: 0
