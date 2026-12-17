@@ -524,7 +524,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.78431374}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.9843137}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -582,40 +582,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   lines:
-  - speaker: "\uD070\uBB34\uB2F9"
-    text: "\uC774\uC19F\uC774 \uBC14\uB85C \uC6B0\uBB3C\uC9D1\uC774\uC624."
-    portrait: {fileID: 6628281281909861375, guid: 0d00bb2c380e1714bba003fa84fad1c2, type: 3}
+  - speaker: "\uBB34\uB2F9"
+    text: "\uC774\uACF3\uC774 \uBC14\uB85C \uB9C8\uC744 \uC0AC\uB2F9\uC774\uC624."
+    portrait: {fileID: -572564030453038878, guid: f52e4c89a9676bd40be3c502efb91395, type: 3}
   - speaker: "\uB098"
-    text: "\uAE08\uBC29\uC774\uB77C\uB3C4 \uADC0\uC2E0\uC774 \uD280\uC5B4\uB098\uC62C
-      \uB4EF\uD558\uC624."
-    portrait: {fileID: 6628281281909861375, guid: 0d00bb2c380e1714bba003fa84fad1c2, type: 3}
+    text: "\uC0AC\uB2F9\uC774\uB77C\uAE30\uC5D0\uB294 \uAE30\uC6B4\uC774 \uB108\uBB34\uB098
+      \uC74C\uC0B0\uD558\uC624."
+    portrait: {fileID: -572564030453038878, guid: f52e4c89a9676bd40be3c502efb91395, type: 3}
   - speaker: "\uBB34\uB2F9"
-    text: "\uADF8\uB807\uC18C. \uC774\uACF3\uC5D0 \uADC0\uC2E0\uC774 \uC790\uC8FC
-      \uCD9C\uBAB0\uD55C\uB2E4 \uB4E4\uC5C8\uC18C."
-    portrait: {fileID: 6628281281909861375, guid: 0d00bb2c380e1714bba003fa84fad1c2, type: 3}
-  - speaker: "\uBB34\uB2F9"
-    text: "\uD2B9\uD788 \uBB34\uC2DC\uBB34\uC2DC\uD55C \uBB3C\uADC0\uC2E0\uC774 \uB098\uD0C0\uB09C\uB2E4
-      \uD558\uC624."
-    portrait: {fileID: 6628281281909861375, guid: 0d00bb2c380e1714bba003fa84fad1c2, type: 3}
+    text: "\uBCF8\uB798 \uB9C8\uC744\uC758 \uC548\uB155\uC744 \uAE30\uC6D0\uD558\uB358
+      \uACF3\uC774\uC5C8\uC73C\uB098, \uC9C0\uAE08\uC740 \uC800\uC8FC\uC5D0 \uBB3C\uB4E4\uC5C8\uC18C."
+    portrait: {fileID: -572564030453038878, guid: f52e4c89a9676bd40be3c502efb91395, type: 3}
   - speaker: "\uB098"
-    text: "\uB18D\uB2F4\uD558\uC9C0 \uB9C8\uC2DC\uC624."
-    portrait: {fileID: 6628281281909861375, guid: 0d00bb2c380e1714bba003fa84fad1c2, type: 3}
+    text: "(\uC774\uC0C1\uD558\uAD70\u2026 \uBD84\uBA85 \uCC98\uC74C \uC624\uB294
+      \uACF3\uC778\uB370 \uC5B4\uB518\uAC00 \uB0AF\uC774 \uC775\uAD70.)"
+    portrait: {fileID: -572564030453038878, guid: f52e4c89a9676bd40be3c502efb91395, type: 3}
   - speaker: "\uBB34\uB2F9"
-    text: "\uB18D\uB2F4\uC774 \uC544\uB2C8\uC624."
-    portrait: {fileID: 6628281281909861375, guid: 0d00bb2c380e1714bba003fa84fad1c2, type: 3}
-  - speaker: "\uBB34\uB2F9"
-    text: "\uADF8\uB7EC\uB2C8 \uC11C\uB458\uB7EC \uC774\uACF3\uC744 \uBC97\uC5B4\uB098\uC57C
-      \uD558\uC624."
-    portrait: {fileID: 6628281281909861375, guid: 0d00bb2c380e1714bba003fa84fad1c2, type: 3}
-  - speaker: "\uBB34\uB2F9"
-    text: "\uD5CC\uB370... \uBD84\uBA85 \uC800 \uAE38\uC5D0\uB294 \uC800\uB9AC \uC74C\uC0B0\uD55C
-      \uB098\uBB34\uAC00 \uC5C6\uC5C8\uB294\uB370... \uBB34\uC5B8\uAC00 \uC2EC\uC0C1\uCE58
-      \uC54A\uC18C."
-    portrait: {fileID: 6628281281909861375, guid: 0d00bb2c380e1714bba003fa84fad1c2, type: 3}
-  - speaker: "\uBB34\uB2F9"
-    text: "\uC5B4\uC11C \uC81C\uC0AC \uC74C\uC2DD\uC744 \uAD6C\uD574 \uC800 \uB098\uBB34\uC5D0
-      \uAC78\uB9B0 \uC800\uC8FC\uB97C \uD480\uC5B4\uC57C \uD558\uC624."
-    portrait: {fileID: 6628281281909861375, guid: 0d00bb2c380e1714bba003fa84fad1c2, type: 3}
+    text: "\uC5B4\uC11C \uC548\uC73C\uB85C \uB4E4\uC5B4\uAC11\uC2DC\uB2E4."
+    portrait: {fileID: -572564030453038878, guid: f52e4c89a9676bd40be3c502efb91395, type: 3}
+  - speaker: "\uB098"
+    text: "\uC54C\uACA0\uC18C."
+    portrait: {fileID: -572564030453038878, guid: f52e4c89a9676bd40be3c502efb91395, type: 3}
   picture: {fileID: 1039296506}
   nameText: {fileID: 139860855}
   bodyText: {fileID: 1263834228}

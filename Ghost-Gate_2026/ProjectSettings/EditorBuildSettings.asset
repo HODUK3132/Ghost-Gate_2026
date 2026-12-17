@@ -10,22 +10,22 @@ EditorBuildSettings:
     guid: 9f0d0d54497f45d4c8e32f5b27b155bb
   - enabled: 1
     path: Assets/Scenes/cut/Prologue.unity
-    guid: 6d189e3d0e00d6f4eb09896669af57a4
+    guid: 61e07fbbfca630f4b85bf3e71d85c62f
   - enabled: 1
     path: Assets/Scenes/Stage/Stage1.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/cut/cut_1.unity
-    guid: 61e07fbbfca630f4b85bf3e71d85c62f
+    guid: 6d189e3d0e00d6f4eb09896669af57a4
   - enabled: 1
-    path: Assets/Scenes/Stage2.unity
-    guid: 05d753731fec5a848a78c74ec3210cc7
+    path: Assets/Scenes/Stage/Stage2.unity
+    guid: 78869a9e1cced794bbcd95eba47b8d13
   - enabled: 1
     path: Assets/Scenes/cut/cut_2.unity
     guid: af64ae6486228b348a58afdab6afee15
   - enabled: 1
     path: Assets/Scenes/Stage/Stage3.unity
-    guid: 3eed6e959f951714d8c6cbb0269cfffc
+    guid: 3d6e9a1d19983d3498156906fea13f7a
   - enabled: 1
     path: Assets/Scenes/cut/Ending.unity
     guid: ea5f63e645a842049abf904b8778b147

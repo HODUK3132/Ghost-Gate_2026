@@ -50149,7 +50149,7 @@ MonoBehaviour:
   target: {fileID: 988765377}
   prompt: {fileID: 1657662212}
   dialogueBox: {fileID: 814779206}
-  needKeys: 1
+  needKeys: 2
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
   audioSource: {fileID: 602751404}
@@ -77129,7 +77129,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: be816ff2fcbb9d022a95cef6e21e02f5, type: 3}
+  m_Resource: {fileID: 8300000, guid: 9e97ab8e0e7e40c4d8ed2b14d1e717ca, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.3
   m_Pitch: 1
