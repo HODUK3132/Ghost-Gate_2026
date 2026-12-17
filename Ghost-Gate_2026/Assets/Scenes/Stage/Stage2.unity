@@ -50169,7 +50169,7 @@ MonoBehaviour:
   target: {fileID: 988765377}
   prompt: {fileID: 1657662212}
   dialogueBox: {fileID: 814779206}
-  needKeys: 2
+  needKeys: 3
   lockedTalk: {fileID: 39450281}
   requirePersimmonDelivery: 0
   audioSource: {fileID: 602751404}
